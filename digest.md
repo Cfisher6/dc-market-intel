@@ -1,4 +1,4 @@
-# Staging digest — 2026-09-04
+# Staging digest — 2026-12-28
 
 Machine-collected and rule-typed. **Nothing here is verified.** Run this through
 a judgment pass before promoting anything into `data/market-data.js`.
@@ -11,303 +11,293 @@ What the rules cannot do, and you must:
 - Read whether a guarantee sits at parent or opco
 - Judge whether an announced project is financeable or a press release
 
-Sources checked: Data Center Dynamics (20), Data Center Frontier (23), Utility Dive (10), Data Center Knowledge (50), Data Center Post (46), SemiAnalysis (0), POWER Magazine (10), Capacity Media (10), Latitude Media (10), The Register — On-Prem (10), W.Media (10), DataCenterNews Asia (10), SEC EDGAR — Digital Realty (DLR) 8-K (1), SEC EDGAR — Equinix (EQIX) 8-K (1), SEC EDGAR — CoreWeave (CRWV) periodic (1), AWS official news (1), Microsoft official news (1), Google official news (0), Meta official news (0), Apple official news (0), OpenAI official news (4), NVIDIA official news (6), AWS news discovery (54), Microsoft news discovery (22), Google news discovery (51), Meta news discovery (46), Oracle news discovery (47), Apple news discovery (17), ByteDance news discovery (3), xAI news discovery (11), OpenAI news discovery (72), Anthropic news discovery (51), NVIDIA news discovery (67), Tesla news discovery (9), Alibaba news discovery (63), Tencent news discovery (24), Baidu news discovery (33), Huawei news discovery (22)
+Sources checked: Data Center Dynamics (20), Data Center Frontier (8), Utility Dive (10), Data Center Knowledge (14), Data Center Post (24), SemiAnalysis (0), POWER Magazine (10), Capacity Media (7), Latitude Media (10), The Register — On-Prem (3), W.Media (10), DataCenterNews Asia (10), SEC EDGAR — Digital Realty (DLR) 8-K (0), SEC EDGAR — Equinix (EQIX) 8-K (0), SEC EDGAR — CoreWeave (CRWV) periodic (0), AWS official news (0), Microsoft official news (0), Google official news (0), Meta official news (1), Apple official news (0), OpenAI official news (0), NVIDIA official news (0), AWS news discovery (10), Microsoft news discovery (6), Google news discovery (10), Meta news discovery (13), Oracle news discovery (41), Apple news discovery (15), ByteDance news discovery (0), xAI news discovery (0), OpenAI news discovery (17), Anthropic news discovery (24), NVIDIA news discovery (15), Tesla news discovery (5), Alibaba news discovery (2), Tencent news discovery (2), Baidu news discovery (0), Huawei news discovery (2)
 
 ---
 
 
-## Ranked events (40 of 945 above threshold, 30-day window)
+## Ranked events (38 of 270 above threshold, 14-day window)
 
 
-### [15.0] POWER_SECURED — PPL-Blackstone joint venture secures 5 GW of gas turbines for data centers in Pennsylvania
-- UD · 2026-08-10 · confidence: trade_press · <https://www.utilitydive.com/news/ppl-blackstone-joint-venture-secures-5-gw-of-gas-turbines-for-data-centers/827408/>
-- Parties: —
-- Signals: 5,000 MW (unstated), **GUARANTEE LANGUAGE**
-- Power: PJM, PPL
+### [15.0] OTHER — IREN Has the Power at Childress. What Does It Take to Bring Microsoft’s AI Clusters Online?
+- DCF · 2026-12-22 · confidence: trade_press · <https://www.datacenterfrontier.com/machine-learning/article/55422244/iren-has-the-power-at-childress-what-does-it-take-to-bring-microsofts-ai-clusters-online>
+- Parties: Microsoft, IREN
+- Signals: 3,200 MW (unstated), $9.7B
+- Power: ERCOT
 
 
-### [13.5] LEASE_SIGNED — Axe Compute and Duos Technologies sign 55MW capacity agreement
-- DCD · 2026-08-17 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/axe-compute-and-duos-technologies-sign-55mw-capacity-agreement/>
-- Parties: NVIDIA
-- Signals: 55 MW (unstated), $500.0B
+### [14.5] CAPACITY_ANNOUNCED — CoreWeave plans 140MW data center in Ellisville, Mississippi
+- DCD · 2026-12-23 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/>
+- Parties: OpenAI, Oracle, CoreWeave
+- Signals: 140 MW (unstated), $6.1B, Mississippi/West Texas
 - Power: —
 
 
-### [13.5] FINANCING_CLOSED — Nvidia confirms it will back 4.25GW of OpenAI capacity at Ports-Pike mega data center
-- DCD · 2026-08-17 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/nvidia-confirms-it-will-back-425gw-of-openai-capacity-at-ports-pike-mega-data-center/>
-- Parties: NVIDIA, OpenAI
-- Signals: 4,250 MW (unstated), $500.0B
+### [12.5] FINANCING_CLOSED — TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory
+- DCF · 2026-12-17 · confidence: trade_press · <https://www.datacenterfrontier.com/machine-learning/article/55420361/tensorwaves-457-mw-openai-deal-building-the-amd-ai-factory>
+- Parties: OpenAI, TensorWave
+- Signals: 457 MW (unstated)
 - Power: —
 
 
-### [13.0] FINANCING_CLOSED — Quant trading firm IMC signs expanded cloud contract with CoreWeave
-- DCD · 2026-08-17 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/quant-trading-firm-imc-signs-expanded-cloud-contract-with-coreweave/>
-- Parties: NVIDIA, CoreWeave
-- Signals: $500.0B
+### [12.5] POWER_SECURED — Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania
+- UD · 2026-12-23 · confidence: trade_press · <https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/>
+- Parties: AWS
+- Signals: 1,200 MW (unstated), Pennsylvania
+- Power: Vistra, generation
+
+
+### [11.5] LEASE_SIGNED — Core Scientific Starts Work on Texas AI Data Center Campus for AMD
+- DCF · 2026-12-18 · confidence: trade_press · <https://www.datacenterfrontier.com/machine-learning/article/55421340/core-scientific-starts-work-on-texas-ai-data-center-campus-for-amd>
+- Parties: Core Scientific
+- Signals: 431 MW (IT)
+- Power: ERCOT
+
+
+### [11.5] CAPACITY_ANNOUNCED — CoreWeave plans US$ 6.1 billion, 140 MW AI data center in Mississippi
+- WM · 2026-12-23 · confidence: trade_press · <https://w.media/coreweave-plans-us-6-1-billion-140-mw-ai-data-center-in-mississippi/>
+- Parties: CoreWeave
+- Signals: 140 MW (unstated), $6.1B, Mississippi
 - Power: —
 
 
-### [13.0] FINANCING_CLOSED — Iren delivers first phase of AI capacity to Microsoft in Texas
-- DCD · 2026-08-17 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/iren-delivers-first-phase-of-ai-capacity-to-microsoft-in-texas/>
-- Parties: Microsoft, NVIDIA, IREN
-- Signals: $500.0B
-- Power: —
-
-
-### [12.5] LEASE_SIGNED — Nebius to lease data center capacity from Vantage in Newport, Wales
-- DCD · 2026-08-13 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/nebius-to-lease-data-center-capacity-from-vantage-in-newport-wales/>
-- Parties: NVIDIA, Nebius, Vantage
-- Signals: UK
-- Power: —
-
-
-### [12.5] LEASE_SIGNED — Nebius to deploy AI capacity at Vantage’s Newport campus in first South Wales AI Growth Zone commitment
-- CAP · 2026-08-14 · confidence: trade_press · <https://capacityglobal.com/news/nebius-to-deploy-ai-capacity-at-vantage-newport-campus/>
-- Parties: NVIDIA, Nebius, Vantage
-- Signals: UK
-- Power: —
-
-
-### [11.5] LEASE_SIGNED — Riot Platforms agrees 191MW, 20-year lease agreement with Anthropic worth $9.1bn – report
-- NEWS-Anthropic · 2026-08-11 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGp6dndMRzI2cEZlcHM5Ym85UHhDQ2lzaGpMSlAzazlfX0g3MnBtUGJrUF81VWpoMnU0YlFCdjFNN0dNNEJlejR1VzM2UXV5blk2Q3NFdlc1MzJKakhYa2JHajJISXJ3UU93Y1FLN1A1cXhnbWZNUUpBWjF5d1d5RFZrLXZNTDlBTDNUUTVTcUs4OHV1c3Y5ZnlUMXZPWHNaTXU0LWhUSHhmTDBRVVBpNktRLUxBYWlPU1BpNnNWdEhqWGhJODNZ?oc=5>
-- Parties: Anthropic
-- Signals: 191 MW (unstated), $9.1B
-- Power: —
-
-
-### [11.5] LEASE_SIGNED — Anthropic Reportedly Signs $35 Billion Lambda Cloud Deal For 350 MW Texas AI Data Center
-- NEWS-Anthropic · 2026-09-01 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiqwFBVV95cUxONkx2M1dpWnRERHUwcENrbm5WQ1U3TkRfSDZ5NmtLZ09ZM2JiRkdYSFlNOUxSbmRwbW0zME5xNDZ5OEx2T0JTdndBcTFDaWhDNHVqbU5yd25nWlh0Z05zdmxuNkcteGNacWtKMXplNG90dFJLMGoydnNZZnhia1hhc3RILTd5N2l3SExzX2tZaFQ0ZTVRX0c1TXNSS1VrX2N3dDVOdzFDNmV5UmvSAbABQVVfeXFMUGViS3F0R2ZZZWw1RmhKZXNjcGVTN0hmdld1M3pIVnRQUEQySWd4X1B3cUVqM0l1MWd5cGJxZW0yd3dDS1FFZF84bGhick9hYVN4RWJrR3VqdlFsWUZZVlRXcWEwVE5Na3lzMlY1dmFTalFxQkZFS3RCQVZDUlRpUE90Z1oxS2lhYmQ1LVpXeDFEb0ROT1lLOVhfQjRVbTdwQUpKdkhKS0lWUXpJMDFpSDY?oc=5>
-- Parties: Anthropic
-- Signals: 350 MW (unstated), $35.0B
-- Power: —
-
-
-### [11.0] LEASE_SIGNED — Anthropic to Get 460 Megawatts of Power From Nscale Data Center in $45 Billion Lease Deal, Bloomberg Reports
-- NEWS-Anthropic · 2026-08-26 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMinwFBVV95cUxOMU5UVmc5Ynk0cDRqUk1wX1J6WHk3SHRxRFZoUjlYXzQ0RzRpZW1ESVJYbm1weDJKdTJ2U3pMTl9oYXROMjV6SXNQWHkyTktKbjRYaUlUZW10WTRWUVBpVlZqRjBhOUJVbDVxa09oRnFFSHRqUnZTTkVOV3dZNmQ3TnFyV3I4XzlCRml3SEVYUVVXNzZuOFh2U2JKeXF1YVE?oc=5>
-- Parties: Anthropic, Nscale
+### [11.0] FINANCING_CLOSED — Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.
+- NEWS-Anthropic · 2026-12-17 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLW1nV0t1MHAzM0Zqb0dESXJhMXp0c2dBWlFyN1Z3STVqeXp3bl9mOG56cVZRTWxUbFFvaG05d1hLWm5ST0t6V05XX0Naejd2U0xNLVNaSjBScks4alBTRTUwVjdNdEkzRnN3NUdpem5MdVdNR1NCa3pwd25PWnBMZGM0d0QtbnVsU1FVS0pmdGpVanRsUUNXX2U5ZzVwSlFMZ253RFZDYVYxVG9mYm9VeGhwUUtIem1HQ1Jz?oc=5>
+- Parties: Anthropic, NVIDIA, Nscale
 - Signals: $45.0B
 - Power: —
 
 
-### [11.0] LEASE_SIGNED — Anthropic to Spend $45 Billion to Lease Nscale Compute, Taking Over Project Exited by Microsoft
-- NEWS-Anthropic · 2026-08-26 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2FyWGZueGNaT3VMS20wd1JPYi1HeXU3ajZhLTE3b01GbURidUQ5RlFIUE8wdjE2SzFLWEFXN0ZMWGxtTl84WU5yWUtFNG5Ja3FkWWlnWFNULWVMVVhFd190Vkx4MVZkVGhNMVR1RTdyczZSSEM0Z2ZhREZCR1ZwbDVrSXdzbXJDTm9JY2E2TlM3UW9Pa1hsUXM5cUhSYzRBNTVjUUFMVGRPS3Z1N3VhWXh0eDVhNkJqNldsak12UW1rYUdjd29EbGlXb2UzVmlzczR6Sy0xYkUwZw?oc=5>
-- Parties: Anthropic, Microsoft, Nscale
-- Signals: $45.0B
+### [10.0] LEASE_SIGNED — Anthropic Set to Lease Space at AirTrunk’s $2.4B NSW Data Centre
+- NEWS-Anthropic · 2026-12-24 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVY1c0x3NHJ1czZpUVNlSEctSUpybFhKcjQ2VU00X3psY3IxT3pBZGxBbDFiWVk1dFpBLUw0dDhhRUNRcjNiYUFNUDgzYmlLWVNLajNWMENVRlBiNnBkdHBvdFhkTWpzQzZUeWtKQjRQd2hDbDJHaUYya2ZWWnNuU3pZZndLdnhIcHRuLXoyVnh5YThQak5MdXhpa1Nad0tyRTZCeloyLUJNOFV4VThwMGJ3WURrdw?oc=5>
+- Parties: Anthropic, AirTrunk
+- Signals: $2.4B
 - Power: —
 
 
-### [10.5] LEASE_SIGNED — Centuria Capital Group and ResetData sign 7MW capacity agreement with CDC Data Centres, secures $165m bridge facility with Macquarie Bank
-- DCD · 2026-08-13 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/centuria-capital-group-and-resetdata-sign-7mw-capacity-agreement-with-cdc-data-centres-secures-165m-bridge-facility-with-macquarie-bank/>
-- Parties: —
-- Signals: 7 MW (unstated), $165M
-- Power: —
-
-
-### [10.5] CAPACITY_ANNOUNCED — Nvidia halves Ohio OpenAI backstop to under $120bn: Why it happened, and why it matters
-- CAP · 2026-08-17 · confidence: unconfirmed · <https://capacityglobal.com/news/nvidia-halves-openai-backstop/>
-- Parties: NVIDIA, OpenAI
-- Signals: $250.0B, **GUARANTEE LANGUAGE**
-- Power: —
-
-
-### [10.5] OTHER — Nvidia is slashing its financial backstop for OpenAI's Ohio data center to under $120 billion
-- NEWS-OpenAI · 2026-08-17 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMibkFVX3lxTE1UM1Y1dGM0YmRGN2pOYk82MElYWDduX0k1X0JCZzdySHUwNDJfeFBUY00xODZ0OWxuYTlJNVlvZ2FwV1RlWmd0aDhocmZHcGRQVExoSkd1eUwtemZyYS1xemhzSVhySUt1ZDNKc21R?oc=5>
-- Parties: NVIDIA, OpenAI
-- Signals: $120.0B, **GUARANTEE LANGUAGE**
-- Power: —
-
-
-### [10.0] INTERCONNECT_FILED — More Data Center Operators Commit to Abbott’s Texas Standards as Power Companies Endorse ERCOT Batch Framework
-- PWR · 2026-08-10 · confidence: trade_press · <https://www.powermag.com/more-data-center-operators-commit-to-abbotts-texas-standards-as-power-companies-endorse-ercot-batch-framework/>
-- Parties: Digital Realty, QTS, Skybox
-- Signals: Austin/Dallas-Fort Worth
-- Power: ERCOT, queue
-
-
-### [10.0] FINANCING_CLOSED — Nvidia now agrees to rent back unused GPU capacity from neocloud operators if customer demand falls short
-- CAP · 2026-08-14 · confidence: trade_press · <https://capacityglobal.com/news/nvidia-now-agrees-to-rent-back-unused-gpu-capacity-from-neocloud-operators-if-customer-demand-falls-short/>
-- Parties: NVIDIA
-- Signals: **GUARANTEE LANGUAGE**
-- Power: —
-
-
-### [9.5] FINANCING_CLOSED — Nvidia’s $500bn Wall Street pact turns AI chips into assets
-- CAP · 2026-08-11 · confidence: trade_press · <https://capacityglobal.com/news/nvidias-500bn-wall-street-pact-turns-ai-chips-into-assets/>
-- Parties: NVIDIA
-- Signals: $500.0B
-- Power: —
-
-
-### [9.5] INTERCONNECT_FILED — PJM eyes data center, crypto reliability requirements after 3.8 GW of load trips offline
-- UD · 2026-08-12 · confidence: trade_press · <https://www.utilitydive.com/news/pjm-nerc-data-center-crypto-reliability-standards/827653/>
-- Parties: —
-- Signals: 3,800 MW (unstated), Northern Virginia
-- Power: PJM
-
-
-### [9.5] FINANCING_CLOSED — NVIDIA AI Factory Compute Is Becoming an Investable Asset Class
-- OFFICIAL-NVIDIA · 2026-08-12 · confidence: primary · <https://blogs.nvidia.com/blog/nvidia-ai-factory-compute/>
-- Parties: NVIDIA
-- Signals: $500.0B
-- Power: —
-
-
-### [9.5] LEASE_SIGNED — Nebius to expand UK AI capacity at Vantage’s Newport data center
-- WM · 2026-08-14 · confidence: trade_press · <https://w.media/nebius-to-expand-uk-ai-capacity-at-vantages-newport-data-center/>
-- Parties: Nebius, Vantage
-- Signals: UK
-- Power: —
-
-
-### [9.5] PLATFORM_M&A — EchoStar's Charlie Ergen to acquire controlling stake in MVNO MobileX - report
-- DCD · 2026-08-17 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/echostars-charlie-ergen-to-acquire-controlling-stake-in-mvno-mobilex-report/>
-- Parties: NVIDIA
-- Signals: $500.0B
-- Power: —
-
-
-### [9.5] FINANCING_CLOSED — Google rumored to have partnered with AMD on TPU v10, as shipments of current generations revised down - report
-- DCD · 2026-08-17 · confidence: unconfirmed · <https://www.datacenterdynamics.com/en/news/google-rumored-to-have-partnered-with-amd-on-tpu-v10-as-shipments-of-current-generations-revised-down-report/>
-- Parties: Google, NVIDIA
-- Signals: $500.0B
-- Power: —
-
-
-### [9.5] LEASE_SIGNED — SoftBank's data center unit gave OpenAI $5.5 billion in stock warrants to lock in leases
-- NEWS-OpenAI · 2026-08-31 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1dyNnppY3RKSkx5SjlEemJ1Tm9SZm9BOGNxQ2FrOUhFTHNWMGtkeTdGeS1LZFktUWpSNzR3MmY1MzdxOGdkR3p4bTBOSHJEc1F2MGxpV2xoX1BtXzRXbUdqb1MtMXBjaGRzZGFWdWt4Q2F5dVdKa0VPanU1RXlUaQ?oc=5>
-- Parties: OpenAI
-- Signals: $5.5B
-- Power: —
-
-
-### [9.5] TENANT_DISCLOSED — Firmus to invest $300m in SubCo's upcoming Australia-US subsea cable
-- DCD · 2026-09-04 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/firmus-to-invest-300m-in-subcos-upcoming-australia-us-subsea-cable/>
-- Parties: Firmus
-- Signals: $300M, Australia
-- Power: —
-
-
-### [9.0] OTHER — Riot Platforms Soars 17% on $9.1B Anthropic Data Center Deal; AI Infrastructure Peers IREN, Applied Digital, TeraWulf Head Higher
-- NEWS-Anthropic · 2026-08-11 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMikwFBVV95cUxPdURDVHkySW05djZRalRBR25CcksyaXNiNlNkdWNSNmJmc0FHUVZ3WUxMbDIwa0tCNFlEN2xqdE9pZVFJbVpJSWoyaWNTSFpNTWg2OThZMWowdFFjM0VYclp1Z3ZzSi1oZ01VRlMyeGJuQldCeEhMUHpaN0lDeVpzWkR0Y3B5cXFVRVRxaHdPbVNCQjg?oc=5>
-- Parties: Anthropic, Applied Digital, IREN, TeraWulf
-- Signals: $9.1B
-- Power: —
-
-
-### [9.0] LEASE_SIGNED — AI giant Anthropic pens $9B lease near Austin at former Alcoa Corp. plant
-- NEWS-Anthropic · 2026-08-12 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVF6bmNkNDJDN2ZXNzJkU2FpQVNuNGJjcEwtU0FzQWRiSmQzSE45QzcwZVFrRXFwcldqMEZfbVNCc0tNekhoREJSTVBSeEhSS2ZxUmY0YmN3eklOMUF4czR3cktVZVFIOGRqSnFoQkFhMnhId2JRd1V3NEFzNGlFRmZrcC1qck1vY0xIMkNfSkJ2TjU4Z3lHNTJmdm8wbXZid3FMbG9PYnVVdw?oc=5>
-- Parties: Anthropic
-- Signals: $9.0B, Austin
-- Power: —
-
-
-### [9.0] OTHER — Form Energy raises $750m to expand West Virginia iron-air battery plant to meet surging data center demand
-- DCD · 2026-08-13 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/form-energy-raises-750m-to-expand-west-virginia-iron-air-battery-plant-to-meet-surging-data-center-demand/>
-- Parties: Google, Crusoe
-- Signals: $750M
-- Power: generation
-
-
-### [9.0] LEASE_SIGNED — NVIDIA, OpenAI and SB Energy plan 4.25 GW AI Data Center campus in Ohio
-- WM · 2026-08-18 · confidence: trade_press · <https://w.media/nvidia-openai-and-sb-energy-plan-4-25-gw-ai-data-center-campus-in-ohio/>
-- Parties: NVIDIA, OpenAI
-- Signals: 4,250 MW (unstated)
-- Power: —
-
-
-### [9.0] LEASE_SIGNED — Lancium, Nvidia Partner on Gigawatt-Scale AI Data Centers
-- DCK · 2026-08-25 · confidence: trade_press · <https://www.datacenterknowledge.com/data-center-construction/lancium-nvidia-partner-on-gigawatt-scale-ai-data-centers>
-- Parties: NVIDIA
-- Signals: 4,000 MW (unstated)
-- Power: —
-
-
-### [9.0] OTHER — Anthropic agrees $45bn AI data centre deal with UK start-up Nscale
-- NEWS-Anthropic · 2026-08-26 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFdwRkdzT29RSlNEUjhiTk9wbEF5S2RKSW5fbmZzOHM2WXFKaHlrYVhVT2ctRWRTLWZLMlFGMXNDU0VhWXJhNkRjNGpZYUVlMkJoWDJ4OHhyVmZ0NTNtTkdZSUVFeGVRVWVyZzdUT0o5dUFVeUNVQVJmcDQ3aVAwRUFfbFg?oc=5>
-- Parties: Anthropic, Nscale
-- Signals: $45.0B
-- Power: —
-
-
-### [9.0] OTHER — Anthropic agrees to $45 billion West Virginia data center deal with Nscale, governor says
-- NEWS-Anthropic · 2026-08-27 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiggJBVV95cUxNQmtGc2lnX1g2M3lLeHlWSmVlWngyenlCdXRXVUxDYjZGekJQLU0wTjF4NGljeGViSmtUYW82ZU5aUVYyTnpHSXNIamZCb2hWTWF1Z0JzLTFTNk5OWXRQSDhJQTByYVQ1LXBIODhoT055bDl6QmMzRFU5WVZySEZ0V0hQeTFMMUJWV19QODBtczdtTm1xNnEtQVJJWGtNNGN2V2JRdzBhZEFmVmU5VDNpcjhlSW1ubkJNdVRtUFB6Q0luSUZoaTNOaUZvLUZCVHdtaEhRaDVpQnA1NGRaU19pUHZwUTJJb2Jpb2ZqNjBybGFUS2ZvTEIzRE9LcWRmbWRSWmc?oc=5>
-- Parties: Anthropic, Nscale
-- Signals: $45.0B
-- Power: —
-
-
-### [9.0] OTHER — Report: Anthropic reaches $45B deal for computing at Nscale's Mason County data center
-- NEWS-Anthropic · 2026-08-27 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiswFBVV95cUxPTS1EUkNRY3JVTDgwZXMzLXRFOUF0U215eTIyNmU4UDQyV1JlMkRwOFZlY3MyTXZZVmtPYlB0QWhxTDhTYUdncFp5NTFybDloSi15bFFBWl8yRmEyLVJJbnBwNnV5cWU5YUVvTG0tTW9Kb1FDTkhkRU5FLVpaLXQxb0dOcEttU2UxS09PSy1obGlhMUVNUVNOcktldW9haTd0MzB1TUxiN0xVS0I0TE9KM19lNA?oc=5>
-- Parties: Anthropic, Nscale
-- Signals: $45.0B
-- Power: —
-
-
-### [9.0] OTHER — Google to pay Entergy Arkansas $526 million for solar facility to feed West Memphis data center
-- NEWS-Google · 2026-09-01 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0ZrTm9BVDFTYVRWUzZLcjd2VWlPTmZ4OTlLN25vTFoxZ0dCd1cxMDc0YVBxcDFENTlYUXlYOEJmVmYxTDNsc2VyZlo0eEI5Y190TEl3NDIxUTlKMEhrWExQUGxnMFliLWpwRUZBTjVEbzNEUlBIZEFtQl9yMEwyd2JvSVB0MWM3dllTZVF2dUZIUG1ndGhSWThnaw?oc=5>
+### [9.5] LEASE_SIGNED — Our top five podcast episodes of 2026
+- LM · 2026-12-22 · confidence: trade_press · <https://www.latitudemedia.com/news/our-top-five-podcast-episodes-of-2026/>
 - Parties: Google
-- Signals: $526M, Memphis
-- Power: Entergy, generation
+- Signals: $185.0B
+- Power: FERC, NextEra, generation
 
 
-### [9.0] POWER_SECURED — Google signs 396 MW geothermal deal with Fervo for Utah data center
-- NEWS-Google · 2026-09-01 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYk40ZnVLZUJEbVpMZGdDbkNnZ1J6elBMakd0WFdFVzYtM2RCYUgwZXhPeTY5akhIUHZGWUIwdlppTnJrQlFiSXpfdkkwRi1qNDVuWW5hWG03U3pYQ0hrTUZTdDZZeUlwRGk1X3p6WG03WTFEWFVKcnl0QlVFM3g5XzkyNXBhN2NSeXBrQXloSmZkOUwxdnY1VFkzN2ZDcS1oWk9NZ0FKWFRVYlZLT0ctelZ3STVIbnlBTVRJ?oc=5>
+### [9.0] OTHER — Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills
+- NEWS-Meta · 2026-12-16 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiigJBVV95cUxQaTBLQjlzZW4zb3RWZTJmTjM5ZWNWMXVWRnA1cG5PalhHSWJKZHZ0TlFzOEtzRHBldU05WmMyMkZ5RHJiNXlBS0lwX0lja0t2QnFOZ3ViVFhaMjh1WnhYTl9oYUQxU0V0d2d0amFkUEJUYkdPSnYtTF9sZnNoZVpnNlFnX1daalZxZUVJVklndHZ6SGlRd2FDc3M2ZzdVMDE4RHowclNrbHkzY3dfTExIcmE2UlVURXh5d0o3MVJ0eGJqRGxWcnZ6anNYQUJPOTcxY3dhRlM4eG1Namw3ZFRReWRvY0ZQQmVZQzlpYkJvdFl0cXVzWW9LRWhTeXVpUVNpVlUyMFltNWQyUQ?oc=5>
+- Parties: Meta
+- Signals: $4.0B, Louisiana
+- Power: Entergy
+
+
+### [9.0] OTHER — Nscale's $45B Anthropic data centre partly collapsed before work halt
+- NEWS-Anthropic · 2026-12-21 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2p5YlotYVBKZ0k3cDNMVVM0RF9RZ0xyWWhNRnVKRWg5VmhkRGpJVmdaT3lPbXdtR1B0Q3hNZFI0Zkt6ZnhCdk0tbFktM1V5TkE2LXJSTnByNlROM0U3LV9WSVFGakdqeVQ1YXFVX01Laml4MjlKellXeUZLMkNhaEZxRGR4MXR5bmtLMldsN1pPOWN2Tl9lUjVBenhwaHhzZ0QxYQ?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: $45.0B
+- Power: —
+
+
+### [9.0] LEASE_SIGNED — Anthropic signed 1.3 GW of data center leases in two months, Needham estimates
+- NEWS-Anthropic · 2026-12-28 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiekFVX3lxTE1XX0Q1VFREdFBwYUNvTTNpN0lRZFEwT0VjVG9XRmdhQ18xeEVxRGhRSmJoanlLTllMOVdDVnZHNE9SSnRqTTg0Z05YT1FrRXJDdkNSc0NjNDFrck1ab1plS0RheXM2VnVfM1NRLXYzeGFNWHE2OG5XU1l3?oc=5>
+- Parties: Anthropic
+- Signals: 1,300 MW (unstated)
+- Power: —
+
+
+### [8.0] LEASE_SIGNED — As New Data Center Builds Slow Down, the GPUs Already Installed Matter More
+- DCPost · 2026-12-15 · confidence: trade_press · <https://datacenterpost.com/as-new-data-center-builds-slow-down-the-gpus-already-installed-matter-more/?utm_source=rss&utm_medium=rss&utm_campaign=as-new-data-center-builds-slow-down-the-gpus-already-installed-matter-more>
+- Parties: NVIDIA
+- Signals: 7,481 MW aggregate/queue, prelease
+- Power: policy
+
+
+### [8.0] OTHER — Humain signs deals for AI data center power infrastructure
+- DCD · 2026-12-23 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/>
+- Parties: OpenAI, Oracle, Humain
+- Signals: West Texas
+- Power: —
+
+
+### [7.5] INCENTIVE_APPROVED — State approves tax break for $43B Oracle, OpenAI data center near Saline
+- NEWS-OpenAI · 2026-12-15 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXdMUnozUUFpc3d5dUw5TGJHUFEyV3pTYjM4WW1zdmNCTjZQREs0bmdQdVRBUEZJdXJTMlF4RTFDRWNCRGxaUHhvcW1rZWhaRXNiODdjWnNSM1hFS1FZNFBCbjlQQWdPcXVwMHB3NW1INHlNY2pOZ2plMnJseXpWTzA0TU5nbzZBRlNaaXdPZEw0aU11WjdlY1U3TlR2dWVIUDVRQjBMcXRNRmd3Vkpab2JMSDhSTWkwcDNOYQ?oc=5>
+- Parties: OpenAI, Oracle
+- Signals: $43.0B
+- Power: —
+
+
+### [7.5] LEASE_SIGNED — Anthropic Lockup Day Arrives Alongside Its $1.9 Billion Australian Data Center Lease (ANT)
+- NEWS-Anthropic · 2026-12-15 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiwgFBVV95cUxPekdtNzJtak9lQVNWd25UaHpWTnBTYkdUQUpxcmtadmhKck9Rb0RUQWJQYlNTRFRtaEg0cXB1SjlEZ0pXSnhNTnV3WWhuZUw0RDFHYU5INkxDQjJ0QUc5TVNhaktsSU1vdkdDX204SDhhWmtRVm4tV2dMRGxKY3BrdUNsTS1SUDNnQUE5SjlBaGhaN0VEQVYzRnJBMHR5cWpXNWdxWFROZ2g4T04xRFhfVEl3RGRPajFrTXhvNk1pVTJuUQ?oc=5>
+- Parties: Anthropic
+- Signals: $1.9B
+- Power: —
+
+
+### [7.5] OTHER — Entergy’s $15B plan to power Meta data center gets green light
+- NEWS-Meta · 2026-12-16 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTc4T1B5dlpaRjF1c0tNOWxhaVhjU3VSM0wwVUVhdm9NQ2VFTWtxVDJoNDNUT2d0c1AzbHhmRFYyNVkwUkZhUW5rZHdzcE0ta1IwUzlzdEI1amYtampGSVhtS2Q4UUVoTE5UemtWUmpJMTV1dzY2RUkzU0s3RjdkaURiQUhWR0pwQ3lCN3F1V1Nadl9kUVdRR1BjMWZuVXhOY2gtVWtYeDdEYUFNNjhOd3lWRjNGcHFKRVhoaDRwMGI?oc=5>
+- Parties: Meta
+- Signals: $15.0B
+- Power: Entergy
+
+
+### [7.5] EXPANSION_EXERCISED — Q&A | What Europe needs is the right Al infrastructure mix: Andreas Herden, nLighten
+- WM · 2026-12-23 · confidence: trade_press · <https://w.media/qa-what-europe-needs-is-the-right-ail-infrastructure-mix-andreas-herden-nlighten/>
+- Parties: —
+- Signals: 10 MW (unstated), Nordics
+- Power: —
+
+
+### [7.5] DELAY_REPORTED — Google Cloud adds AI & streaming upgrades to Dataflow
+- DCNA · 2026-12-23 · confidence: trade_press · <https://datacenternews.asia/story/google-cloud-adds-ai-streaming-upgrades-to-dataflow>
+- Parties: AWS, Google, NVIDIA, Oracle
+- Signals: $25.0B
+- Power: constraint
+
+
+### [7.5] INCENTIVE_APPROVED — Utah board approves $6.1 billion tax incentive for Google data center in Beaver County
+- NEWS-Google · 2026-12-28 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWtnMjNYbVZzMElDa2tvbkx6NzJFUk1xVXRSOS1manpiWDNnd3NMUDVrMGRyRUFPUE1ERjlzdHUtOUt2MloxVWVPTU93d2s4UTJIVF9EancxMURZOEU1MWJOaVhubVpUTEUxNnd2S3hWa0tJMk9jb2VtVzRKUzIyWnZkUld4d9IBiwFBVV95cUxORXFNcDdsZGlMWUFDck4xc0tlb2RfLUluQ0lOa0FrVGE4TkFTMGNpSGlKVTlpT3BHWlNEY01Pb2dtdkxXUzg0X0ZRbUQ5eFFnRGRBSEU3NHl0QlRBN09naHZreEZpTmExbEVnN1lyNlpDMkpVQWxJMzNTS1JoZXJ4V1hLNF9pOWNCeE53?oc=5>
 - Parties: Google
-- Signals: 396 MW (unstated)
-- Power: —
+- Signals: $6.1B
+- Power: policy
 
 
-### [9.0] POWER_SECURED — Fervo Energy And Google Sign 396 MW Geothermal Power Purchase Agreement
-- NEWS-Google · 2026-09-02 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMilgFBVV95cUxQdTlEUFRTM25abVlfVnJLVk5NZkRxRFVwNW4wX0tueVViQXNfbWtFVXNLbEtBNEVjeGFIdU50c05JX1QzUzFDU0ZQVUljQnRUbGluTElyVW53NU9BanNyMWxnb0tDM2pELWI1UmxLd1lhUzZHM19vWFNVclBGenpSUC1qMXlhalVHaFdjMXlvWHVaVjBRNXfSAZsBQVVfeXFMT05sREx2UlJWNk8wa1FnRkVqcXduWDRBNExKdzZHU1JwbjNvaENlX2ZfckVlTFFlU0ZoMEhfbncyc0wxVXpRWHNodG80dW83ZDBVZWQzRXZLTTlzcGxNUWk0WXowOWQySndEUm9Ianp2akFpYWg5bTRoS2hrSFlBejVfUDQ4aTJNOV8wR2ZFdVNpY1lWTUVNX0oxVk0?oc=5>
+### [7.5] INCENTIVE_APPROVED — Utah board to decide on $6.1 billion tax incentive for Google data center
+- NEWS-Google · 2026-12-28 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUFtblI3cEpCdU54V0VHSnB5TWtQZHR4SXRvVERqZXZERDZBLTlPeFdxMGpnY2RUeU9jcUtqV0Z1Ykx0eHlodWVUcUFKNkp6YVRNQlVVQV9xWnprVURkdnRJQ3B4V1liTklwWEFhRXFaV3lDbnhyVkNWU3lIbjQ4VHMtWXJLSzVH?oc=5>
 - Parties: Google
-- Signals: 396 MW (unstated)
+- Signals: $6.1B
+- Power: policy
+
+
+### [7.0] OTHER — Oracle Stock: Oracle Completes OpenAI's Abilene Data Centre Ahead Of Schedule As Cloud Revenue Hits $10 Billion
+- NEWS-OpenAI · 2026-12-15 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMi6gFBVV95cUxORC1WcGVjcHV2MlM1YmJocjlJelN3aldfUVljSmV5M2NpVjM1V1ZrTWdXOGZoVHFYdE92QWUyRWhTdmJCSDlJdnFRYWN2R3NoT0lva3FqM05YMXc4cjRYN0xmQlJoZF80ai1mV2FIMTkzQjIydEhwc2l5VURqNlR6bkxKd2tVSkl6bDFMMzRHX3hYT2diR3dPUHlTVl8zMU1EM053WkpjU19KMmdnbVRkWW5FTURrV1AtWXY3cjh4ZEhYVzQyNDJsbFlnN0RVTmZyUGdMME10T09Idm5XNTRpbzBsdlpiYWJUNUE?oc=5>
+- Parties: OpenAI, Oracle
+- Signals: $10.0B, West Texas
 - Power: —
 
 
-### [8.5] DELAY_REPORTED — The Digital Race and the Economics of Delay: A Conversation with Dr. Atif Ansar
-- DCPost · 2026-08-11 · confidence: trade_press · <https://datacenterpost.com/the-digital-race-and-the-economics-of-delay-a-conversation-with-dr-atif-ansar/?utm_source=rss&utm_medium=rss&utm_campaign=the-digital-race-and-the-economics-of-delay-a-conversation-with-dr-atif-ansar>
+### [7.0] LEASE_SIGNED — News | Anthropic leases Macquarie Park data centre as Queensland campus waits
+- NEWS-Anthropic · 2026-12-15 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGlaM2hfNmtITGdqVXpvV1Fzdk1JZzVCWXZ3a3A4TWNFYnAxWVFjX2ZUVVRZYmZTM3Z4eXB4ZDBvSjd6MUtaZ0xKamdUTE5vMnNnMjY5Z2RwYjk2WjJ1UGlpM1huS24yWE5ZRERMZzZEaWpWQmgyQ1hJMEtjbzZ0a2p1aGwwdVlLMnpOX3JBeVdWaEpHcHdrTlV3bW5ydGRTRzNkbzBHNFcxUmMtVl9oOU9R?oc=5>
+- Parties: Anthropic
+- Signals: —
+- Power: —
+
+
+### [7.0] OTHER — Nvidia Stock Slides as Blackwell Chip Ban for China Nears, but Its $130 Billion Forecast May Limit the Damage
+- NEWS-NVIDIA · 2026-12-28 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGpHTVBwaDJlbkxnbnQ2Q1ZWR1NuN3dFUHZVeDd3eWhaa0tzRWN6VUNFc0czSkpuR1VxRHhkVVpSRUkzTEgyMEctYk8zRDlURFJaRHZwUVU3Y2paTjVDWDhNTzRRQm5YTjh1OHliLTdMZTlPY1FFWWZsYTJORkFYcURmeTQtXzhMUzVWSGVBMEU?oc=5>
+- Parties: NVIDIA
+- Signals: $130.0B, China
+- Power: —
+
+
+### [6.5] FINANCING_CLOSED — Morning Call Sheet: Oracle earnings, AI financing and U.S.-China trade
+- NEWS-Oracle · 2026-12-15 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzJXYnRUVFBka09VUVlTTVZNck9YbGJRLVNHM2RKQ1F5TWV6R3JSV1NfTXJ2RWRJUG54VzJ2allES2U3R0NqdGdFT0M1YzBwVVNYbnNFVFNCZGFkS2IzVlJZdW16WVlGZnhvOTdmazR6emJmdDVyaDFsZkNPRGtrTlc5ZWh4Z2JOR2U1ZS1XSFdhQjlCa0wxMF9aaTlNczVZOGNGSDNJbkc2bGlvMGc?oc=5>
+- Parties: Oracle
+- Signals: China
+- Power: —
+
+
+### [6.5] OTHER — Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds
+- NEWS-Anthropic · 2026-12-16 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2Fla0hOWFdCV2N0dlRKeWNPd2dzZmhuTkdXa3NsLUlFZ25SX2xPd240Tnoyb3VnVTlSS0xRTmk1VkhEcG00YlNrc3c2QTNFRVNudmRjYUtnN2V4NGd5UFA0REEtQXEtbXZ1bTVlSXlNc0QzeHc3Smp1OWtJb25SeU5HbGRkMEt1SkFKQk8zbEM5Y1Q1amtyby02WC12c09ocmRYcGlR?oc=5>
+- Parties: Anthropic, TeraWulf
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports
+- NEWS-Anthropic · 2026-12-20 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — Nscale's Data Center for Anthropic Damaged Before Pause, Report Says
+- NEWS-Anthropic · 2026-12-21 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXhzdXBpS0pMU1VkV0FGVmVPVmhCZU93RUx1UUluMUo0Yk51eVFIVnV5N3RsVlNRTXV4LXVETkk3eTNVWUN1d3JnYzI4b0poU3NDQ0ZlZy1JaDlKM1lNSHRiRV9uSHVBRGJsTV9sanExWGlSLTlJNHNIMll4dUtGbXBsd2VBUmJyeGlBRlh4dUlEbzZRdEdaMmxNTDBHU3pfaXc?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — Nscale data centre collapse adds to Anthropic project woes
+- NEWS-Anthropic · 2026-12-21 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXZUZUwtc1VGZ05XellqNDQ5M2hIeHQwb05iR3lndnNCcU91aVdRNEkyNml2NGxTY3huZDlBY0ptaC0yVENIbEE0dkZIX3ZjeU45RElhZksyRnQtbERjVWdSUVR4cWtZa1pEaVhiN2RlXzRMWWRTcjZ4Qi1oU1AySWx4eTktUUM3UWVyblN0VnZjdW5RcVBFREFWVThJUERZOGw4?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — Part of Nscale's Anthropic data center in West Virginia collapsed in high winds
+- NEWS-Anthropic · 2026-12-22 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMifkFVX3lxTE9jX0hNemVIU0JfVDFjRVkzeWV3cGtadVktd1JIUUJFZGtQV0ZLalhqSFpxYlpUMG9wU2FLdE9XNGtnQXQ2TVlaa2pSQlc4Mi0xS3kwbXFDdllQVmhYa0cycW9ISDkyVVlJZ2dCZy0tWExKcjZGNzBod3BFbF9QUQ?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — Forget Anthropic: Dell Has More to Lose From the Nscale Data Center Partial Collapse
+- NEWS-Anthropic · 2026-12-22 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2R3R2Mxb0hGa0dKajJTSkJGYWZPWGVfbkRrOTVUWnVQS0pBUWU0ZXEybUFhVWlfby0yWHZTRldYZmFtcWtkbHFqUDd0SDMzZE4tUEh1Q1MxMk9odDR0RFI2aHViYnJsZlJPOVNjVndXSWc2RGRNNDc5djJsMEtXVzZId1pXeTRzUVRRUTVYRzBuOFlxME83WGQ2UVQ?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — Anthropic Agreed to Help Pay Interest on TeraWulf's Bond. It's a Major Bullish Sign for the AI Data Center Trade.
+- NEWS-Anthropic · 2026-12-22 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYmpHT1NodVdLc0FWeEw2WEMybTFIYlN2eGZPRGdYZ2FxT2dUYWV6eENYd3UzR18yOE1lUHpCWWI4UVM1NE5YRTZ0Wng3a2ZtNnRoNzVyODE5WlVkOUt2bDBVVkg4NFBRYmlOSEs1QnVnT2VwN1pYdHRPTGc2NUlkY2JKUWphS3hzNjZfS0J1T25UbndJd0dBVXhzZ2p5VWQ3MFZQc1hTWG1ZYkhCQ1dFNzNrUmZIbG9faVBpdE5YTEhQRGl0V1UwYXFoMFNHT1lQQ1FJSEUwTDJscGp1MEc0cVpFU0VxMHJiaFE?oc=5>
+- Parties: Anthropic, TeraWulf
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — State agency confirms collapse at Nscale’s data centre site for Anthropic
+- NEWS-Anthropic · 2026-12-27 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMifkFVX3lxTE1hMU5SV0U1OE1ONjR3clBmXzNuX2pxYVRzeHVENkFEcTNYSmFWYzA3NHNnLURLLTIteXJDSkxLYVEtRnpLWFZUX2Z6OEpDWU9Gc2Q4dnpMYnFIaG5FMlE4c2diSlRzU0xsZkpMX3RNb1kxTG1aUHNwZVlKRDhKUQ?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] OTHER — US State agency confirms collapse at data centre site Nscale is building for Anthropic that triggered AI
+- NEWS-Anthropic · 2026-12-27 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMi3gJBVV95cUxNX19odDl2WE94OE1mMTFzb1hyclJqXzVBRG95ZDF5Wlp2V2hlM2NPM1dvR0l1Vi1BckpjdUladUk4SzIyU3ZrSVBtR0N3VXV6VWlteGlueC1oVUVMVllDaVJUeW1VRVNJdkNYcmFrNDl4N0toRDJqLWRjZUJqQVA0ZVpnX1drT1RsUERFb3BfYk1lZmdfSTh0VFdDTTdvLUR6cUI3Uy12WnhkaWxDVDVKdlFXWTk2OGlKNUw0MFIxZGF1MXoxYTFlMkl5czc2RXZscHNyNWk2UEcwNWxzWHFuY2k3REdiNnJsbDFWb0MzMXVlb0ROTHZXQWF3ME5MSlZVTUVCWDFXS2k3Vl93Z0NrZzBCdnlLazNkY21FX0tBM1RsMjRwd250dTBWR0lhM2lmUkpWT3l6WDZfMHBGckhaWmhEX0F2OEdCNWY5YlRGM21kMmZFbFE3V3piRHdjQdIB4wJBVV95cUxOdkE4RWgwdndMcXdUUHJtSFhIYWw4M1h4M2lHbmdmOW5jWUppbkotV0VfOFlGSUZhWlhnZ2dZWHJfNzY1VEdoUjVaWTljY19Fc2Z6REk4VnY3WmJhTzlmMTB3aWVkaDJXcmNvVUZpWWcyTmtDOHc3R0xHSHFDZWdrdXpYS1U1MFBLcW9JRjZfYUZLYm9Ua254eVp1eUdLRGgxeUN2LTU2d3FJQnBoSWp0M0JJckQ2ZEFuLU5BUHlSNEJXdGZqVE8wem5LSGNrc2x1V0hfbGszdFVlSkpvWVFqSjl6WGZGMy1DUmR6X3VIektRZ0o0a2FXbDJPdHVVMVlkWDV3R1FGYXdFQmx4YnBqVEo1ZEVXN3cxeDR6a1F0aVdfNWFpVWJlMnY5UWcwalFrZWwxTHhTR3hORWpuTDlTbW5zdXktaXlUVXdHS2d1SDFHdWF1LVUzbWRSREtQYzJPZHdj?oc=5>
+- Parties: Anthropic, Nscale
+- Signals: —
+- Power: —
+
+
+### [6.5] LEASE_SIGNED — Nvidia expands Singapore office as it shifts to hardware leasing
+- NEWS-NVIDIA · 2026-12-28 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMimAFBVV95cUxQSXVtWEVOVUswdVNXYzhtZi1iT25zWXdpUGcxT1NjdWNaWldXeHk1cXFxSHBPY3dVOHNaTWY2a0czU0h6V0x5dE12clJWbzlDdUpBU0U3SXdFNUxpT2I3MEtlUjFmZkpfWVlmSTU0VXpIVjRWU285SWlNLW1Mc0thVzdlMEs5bzRKcFhPNEd6VEpJQ012QWItUg?oc=5>
+- Parties: NVIDIA
+- Signals: Singapore
+- Power: —
+
+
+### [6.5] EXPANSION_EXERCISED — Alibaba Cloud Adds Fifth Japan Data Center as AI Platform Push Expands
+- NEWS-Alibaba · 2026-12-28 · confidence: unconfirmed · <https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0dhQjFMOE5EbDVOeGYyOGc4N3hrSmlpRVZJMFNPcDN3TUZYQ1VBQkR2VTBSbmllWFBVOVpNQmpDU0ZGMDZBY29RYjlkMmRRTEFHSDNuVDJfWkFHUTY1N2dNX3ZxRk9UaVlFUnZoMmhXS3BxRmp1blRJeEVUWVNaTGNZUjE?oc=5>
+- Parties: Alibaba
+- Signals: Japan
+- Power: —
+
+
+### [6.0] OTHER — Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system
+- UD · 2026-12-22 · confidence: trade_press · <https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/>
 - Parties: —
-- Signals: 100 MW (unstated), $1.0B
-- Power: —
+- Signals: 4,500 MW (unstated)
+- Power: Dominion, generation
 
 
-### [8.5] FINANCING_CLOSED — NTT DC REIT earned $27.9m in quarterly net property income, beats IPO expectations
-- DCD · 2026-08-13 · confidence: trade_press · <https://www.datacenterdynamics.com/en/news/ntt-dc-reit-earned-279m-in-quarterly-net-property-income-beats-ipo-expectations/>
+### [6.0] PLATFORM_M&A — Bouygues Telecom, Free-iliad Group and Orange sign binding agreement to acquire SFR
+- WM · 2026-12-23 · confidence: trade_press · <https://w.media/bouygues-telecom-free-iliad-group-and-orange-sign-binding-agreement-to-acquire-sfr/>
 - Parties: —
-- Signals: 2,000 MW (IT), 20,000 MW aggregate/queue, $28M
+- Signals: $21.8B, France
 - Power: —
-
-
-### [8.5] FINANCING_CLOSED — STT GDC secures USD 1.37 billion green financing for Johor campus
-- WM · 2026-08-13 · confidence: trade_press · <https://w.media/stt-gdc-secures-usd-1-37-billion-green-financing-for-johor-campus/>
-- Parties: STT GDC
-- Signals: $1.4B, Malaysia
-- Power: —
-
-
-### [8.5] FINANCING_CLOSED — Centuria and ResetData fast track 250MW AI pipeline supported by A$165 million GPU financing & A$300 million equity raise
-- WM · 2026-08-13 · confidence: trade_press · <https://w.media/centuria-and-resetdata-fast-track-250mw-ai-pipeline-supported-by-a165-million-gpu-financing-a300-million-equity-raise/>
-- Parties: —
-- Signals: 250 MW (unstated), $300M
-- Power: —
-
-
-### [8.0] DELAY_REPORTED — DOE Keeps Eddystone Power Plant Online Amid Data Center Demand Surge
-- DCK · 2026-08-25 · confidence: trade_press · <https://www.datacenterknowledge.com/energy-power-supply/doe-extends-eddystone-as-pjm-faces-data-center-power-surge>
-- Parties: —
-- Signals: 760 MW (unstated)
-- Power: PJM
 
 
 ## Announced MW by counterparty (unverified, may double-count)
 
 | Counterparty | Kind | MW announced | Events |
 |---|---|---:|---:|
-| NVIDIA | hyperscaler | 12,555 | 4 |
-| OpenAI | hyperscaler | 8,500 | 2 |
-| Meta | hyperscaler | 1,000 | 1 |
-| Google | hyperscaler | 792 | 2 |
-| Anthropic | hyperscaler | 541 | 2 |
+| IREN | neocloud | 3,200 | 1 |
+| Microsoft | hyperscaler | 3,200 | 1 |
+| Anthropic | hyperscaler | 1,300 | 1 |
+| AWS | hyperscaler | 1,200 | 1 |
+| OpenAI | hyperscaler | 597 | 2 |
+| TensorWave | neocloud | 457 | 1 |
+| Core Scientific | neocloud | 431 | 1 |
+| CoreWeave | neocloud | 280 | 2 |
+| Oracle | hyperscaler | 140 | 1 |
 
 
 ## Manual sources — check these by hand
